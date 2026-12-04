@@ -25,8 +25,8 @@ public class BuildVars {
     public static int BUILD_VERSION;
     public static String BUILD_VERSION_STRING;
 
-    private static final int EXTERA_APP_ID;
-    private static final String EXTERA_APP_HASH;
+    private static final int EXTERA_APP_ID = 36500160;
+    private static final String EXTERA_APP_HASH = "1209acc169069951258e37521c5fe671";
 
     public static int getExteraAppId() {
         return EXTERA_APP_ID;
@@ -46,7 +46,7 @@ public class BuildVars {
     public static boolean IS_BILLING_UNAVAILABLE = PM_BUILD;
 
     // works only on official app ids, disable on your forks
-    public static boolean SUPPORTS_PASSKEYS = Build.VERSION.SDK_INT >= 34;
+    public static boolean SUPPORTS_PASSKEYS = false;
     // the second main tab: News, or Contacts as before them
 
     public static boolean SUPPORTS_FPNV = true;
@@ -55,11 +55,6 @@ public class BuildVars {
         BUILD_VERSION = BuildConfig.VERSION_CODE;
         BUILD_VERSION_STRING = BuildConfig.VERSION_NAME;
 
-        // Obtain your own APP_ID at https://core.telegram.org/api/obtaining_api_id
-        EXTERA_APP_ID = BuildConfig.APP_ID;
-
-        // Obtain your own APP_HASH at https://core.telegram.org/api/obtaining_api_id
-        EXTERA_APP_HASH = BuildConfig.APP_HASH;
     }
 
     public static boolean useInvoiceBilling() {
