@@ -5,8 +5,8 @@ plugins {
     id 'com.chaquo.python'
     id 'org.jetbrains.kotlin.plugin.serialization'
     id 'com.google.devtools.ksp'
-    id 'com.google.gms.google-services'
-    id 'com.google.firebase.crashlytics'
+   // id 'com.google.gms.google-services'
+   // id 'com.google.firebase.crashlytics'
     id 'androidx.baselineprofile'
     id 'idea'
     id 'org.telegram.build-plugin'
@@ -97,6 +97,7 @@ android {
 
     defaultConfig {
         applicationId = "com.osintgramm.messenger"
+        resValue "string", "AppName", "osintgramm"
         versionCode = Integer.parseInt(APP_VERSION_CODE)
         minSdkVersion 24
         targetSdkVersion 36
